@@ -2,7 +2,10 @@
 
 **Status:** Operational / Private Source
 
-A fully automated system to **create, compose, and publish short videos** to YouTube Shorts and TikTok. Designed as a pilot project to explore end-to-end content automation pipelines using Python, Selenium, and lightweight VPS workflows.
+A fully automated system to **create, compose, and publish short videos** to YouTube Shorts and TikTok. Designed as a pilot project to explore end-to-end content automation pipelines using Python, Selenium, and lightweight VPS workflows.  
+
+<img width="1536" height="1024" alt="header" src="https://github.com/user-attachments/assets/336579b2-89b1-45c6-baeb-9777793a812b" />
+
 
 ## Overview
 
