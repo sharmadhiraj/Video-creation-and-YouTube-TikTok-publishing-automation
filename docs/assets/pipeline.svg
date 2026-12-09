@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="960" height="330" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Pipeline: text, footage and music are rendered into a vertical video, published with a browser, and reported, all on a timer</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="959" height="329" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+
+  <rect x="40" y="24" width="880" height="40" rx="10" fill="none" stroke="#94a3b8" stroke-dasharray="6 5"/>
+  <text x="480" y="49" text-anchor="middle" font-size="15" fill="#475569">Timer on a small Linux server runs everything below, unattended</text>
+
+  <g font-size="16" fill="#0f172a">
+    <rect x="40" y="100" width="230" height="52" rx="10" fill="#e0f2fe" stroke="#7dd3fc"/>
+    <text x="58" y="124" font-weight="600">Text</text><text x="58" y="142" font-size="12.5" fill="#475569">any source: facts, tips, news...</text>
+    <rect x="40" y="164" width="230" height="52" rx="10" fill="#e0f2fe" stroke="#7dd3fc"/>
+    <text x="58" y="188" font-weight="600">Footage</text><text x="58" y="206" font-size="12.5" fill="#475569">any video source</text>
+    <rect x="40" y="228" width="230" height="52" rx="10" fill="#e0f2fe" stroke="#7dd3fc"/>
+    <text x="58" y="252" font-weight="600">Music</text><text x="58" y="270" font-size="12.5" fill="#475569">audio you have rights to</text>
+
+    <rect x="360" y="132" width="190" height="116" rx="12" fill="#ede9fe" stroke="#a78bfa"/>
+    <text x="455" y="182" text-anchor="middle" font-weight="600">Render</text>
+    <text x="455" y="204" text-anchor="middle" font-size="12.5" fill="#475569">MoviePy + Pillow</text>
+    <text x="455" y="222" text-anchor="middle" font-size="12.5" fill="#475569">1080x1920 mp4</text>
+
+    <rect x="640" y="132" width="130" height="116" rx="12" fill="#dcfce7" stroke="#86efac"/>
+    <text x="705" y="182" text-anchor="middle" font-weight="600">Publish</text>
+    <text x="705" y="204" text-anchor="middle" font-size="12.5" fill="#475569">Chrome + Selenium</text>
+    <text x="705" y="222" text-anchor="middle" font-size="12.5" fill="#475569">YouTube, TikTok</text>
+
+    <rect x="810" y="132" width="110" height="116" rx="12" fill="#fef3c7" stroke="#fcd34d"/>
+    <text x="865" y="182" text-anchor="middle" font-weight="600">Report</text>
+    <text x="865" y="204" text-anchor="middle" font-size="12.5" fill="#475569">log + screen</text>
+    <text x="865" y="222" text-anchor="middle" font-size="12.5" fill="#475569">recording by email</text>
+  </g>
+
+  <g stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)">
+    <path d="M270 126 C315 126 315 168 358 176"/>
+    <path d="M270 190 L358 190"/>
+    <path d="M270 254 C315 254 315 212 358 204"/>
+    <path d="M550 190 L638 190"/>
+    <path d="M770 190 L808 190"/>
+  </g>
+  <text x="480" y="312" text-anchor="middle" font-size="13" fill="#64748b">Only the Text box is specific to your channel. Everything else is reusable as is.</text>
+</svg>
