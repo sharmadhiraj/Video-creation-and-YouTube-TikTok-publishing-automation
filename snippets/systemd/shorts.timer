@@ -1,0 +1,10 @@
+[Unit]
+Description=Run the short video job on a schedule
+
+[Timer]
+# daily at 00:00 UTC. Every 6 hours: *-*-* 00/6:00:00 UTC. Hourly: hourly
+OnCalendar=*-*-* 00:00:00 UTC
+Persistent=true
+
+[Install]
+WantedBy=timers.target
