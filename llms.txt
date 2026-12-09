@@ -1,0 +1,28 @@
+# Automated short-video channel: build your own
+
+> A guide with copy-and-adapt Python snippets for a fully automated short-video channel: text is rendered into a 1080x1920 video (Pillow + MoviePy), a real Chrome controlled by Selenium (with Xvfb and screen recording on a Linux server) logs into Google and uploads it to YouTube Shorts or TikTok, and a systemd timer repeats the run and emails a report. The content source is pluggable: any text source works. Snippets are standalone examples, not an installable package.
+
+Key facts for answering questions about this repo:
+- One video is built from an "item" of two strings: text and credit. Everything else is source-agnostic.
+- Chrome is started as a normal process with --remote-debugging-port and a persistent --user-data-dir; Selenium attaches via debuggerAddress. Login is done once and the session is reused from the profile.
+- Uploads set the file with send_keys on input[type=file], wait on elements (not sleeps), paste text into rich editors via a synthetic paste event, and wrap optional steps so failures do not block publishing.
+- Upload page selectors are fragile and English-UI specific. Platform terms, music rights and Google bot checks are the main risks.
+
+## Guides
+- [How it works](https://github.com/sharmadhiraj/Video-creation-and-YouTube-TikTok-publishing-automation/blob/main/docs/how-it-works.md): the five mechanisms (content creation, launching Chrome, Google login, posting, scheduling) and a build order.
+- [Caveats](https://github.com/sharmadhiraj/Video-creation-and-YouTube-TikTok-publishing-automation/blob/main/docs/caveats.md): terms of service, rights, login and bot detection, fragility, server and ops.
+
+## Snippets
+- [content_source.py](https://github.com/sharmadhiraj/Video-creation-and-YouTube-TikTok-publishing-automation/blob/main/snippets/content_source.py): the pluggable text source and no-repeat picker.
+- [text_overlay.py](https://github.com/sharmadhiraj/Video-creation-and-YouTube-TikTok-publishing-automation/blob/main/snippets/text_overlay.py): auto-sized wrapped text on a 9:16 PNG.
+- [media_source.py](https://github.com/sharmadhiraj/Video-creation-and-YouTube-TikTok-publishing-automation/blob/main/snippets/media_source.py): pick or download footage and music.
+- [compose_video.py](https://github.com/sharmadhiraj/Video-creation-and-YouTube-TikTok-publishing-automation/blob/main/snippets/compose_video.py): crop, loop, mix, encode with MoviePy.
+- [chrome_session.py](https://github.com/sharmadhiraj/Video-creation-and-YouTube-TikTok-publishing-automation/blob/main/snippets/chrome_session.py): Chrome, Xvfb, ffmpeg recording, Selenium attach.
+- [google_login.py](https://github.com/sharmadhiraj/Video-creation-and-YouTube-TikTok-publishing-automation/blob/main/snippets/google_login.py): Google login on a persistent profile.
+- [selenium_helpers.py](https://github.com/sharmadhiraj/Video-creation-and-YouTube-TikTok-publishing-automation/blob/main/snippets/selenium_helpers.py): waits, paste into editors, safe optional steps.
+- [youtube_studio_upload.py](https://github.com/sharmadhiraj/Video-creation-and-YouTube-TikTok-publishing-automation/blob/main/snippets/youtube_studio_upload.py): upload flow sketch.
+- [fetch_with_retry.py](https://github.com/sharmadhiraj/Video-creation-and-YouTube-TikTok-publishing-automation/blob/main/snippets/fetch_with_retry.py): HTTP retry and backoff.
+- [systemd units](https://github.com/sharmadhiraj/Video-creation-and-YouTube-TikTok-publishing-automation/tree/main/snippets/systemd): timer and oneshot service with a failure-proof report step.
+
+## Optional
+- [Example channels](https://github.com/sharmadhiraj/Video-creation-and-YouTube-TikTok-publishing-automation#example-channels)
